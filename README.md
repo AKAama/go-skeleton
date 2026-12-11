@@ -55,6 +55,13 @@ go-skeleton --version
 go-skeleton -p <项目名称>
 ```
 
+启用 Gin 的项目启动后，可通过 `GET /health` 检查 HTTP 服务是否在运行。
+默认端口为 `3000`，接口返回 HTTP `200` 和 `{"status":"ok"}`。
+
+```bash
+curl http://localhost:3000/health
+```
+
 ## 参数
 
 ```text
